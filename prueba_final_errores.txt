@@ -1,0 +1,3 @@
+int 123abc = 10;
+edad @ 18;
+precio = 12.5.8;

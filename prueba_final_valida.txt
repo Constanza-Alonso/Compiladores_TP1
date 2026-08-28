@@ -1,0 +1,3 @@
+int edad = 25;
+float altura = 1.83;
+edad = edad + 1;
